@@ -1,0 +1,56 @@
+Workspace-Level Suggestions
+1. Frontend (SvelteKit)
+
+Add unit tests (e.g., with Vitest) for components and logic.
+Use SvelteKit’s built-in form actions and endpoints for server-side logic if needed.
+Consider using a CSS framework (like Tailwind, which you seem to be using) consistently across all components.
+Set up Prettier for consistent code formatting.
+Automate i18n key extraction and missing translation detection.
+Add a favicon and meta tags for SEO and social sharing in your main layout.
+Use environment variables for API URLs and secrets (via .env files).
+Set up error boundaries and custom error pages.
+2. Backend (Go)
+
+Add API documentation (Swagger/OpenAPI).
+Implement request validation and error handling middleware.
+Add unit and integration tests.
+Use environment variables for configuration.
+Set up logging and monitoring.
+3. General
+
+Set up CI/CD for linting, testing, and deployment.
+Use Git hooks (e.g., Husky) to enforce linting and formatting before commits.
+Document your project structure and setup in the README.
+Add Docker support for local development and deployment.
+Ensure all dependencies are up to date and secure.
++page.svelte File Suggestions
+1. Accessibility
+
+Add lang attribute to the root HTML (in app.html).
+Ensure color contrast is sufficient for accessibility.
+Use semantic HTML where possible (e.g., <main>, <section>).
+
+2. Internationalization
+
+Replace hardcoded text with i18n keys and use your i18n solution to render text.
+Example: Instead of Welcome Al-abeid to SvelteKit, use a translation function.
+3. Styling
+
+If using Tailwind, ensure all classes are from the config and purge unused ones.
+Consider extracting repeated styles into reusable classes or components.
+4. Content
+
+Personalize the welcome message or make it dynamic (e.g., fetch user info).
+Add a brief project description or quick links to other parts of your app.
+5. Performance
+
+Use SvelteKit’s load functions for data fetching if you plan to add dynamic content.
+Optimize images and static assets.
+6. Testing
+
+Add Playwright or Vitest tests for this page to ensure it renders correctly.
+7. Code Quality
+
+Add comments or documentation for complex logic (if any is added later).
+Use TypeScript for type safety in scripts and components.
+If you want help implementing any of these suggestions, let me know which ones to prioritize!

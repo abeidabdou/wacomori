@@ -213,26 +213,6 @@ cd wacomori-backend
 go build -o wacomori-server main.go
 ```
 
-## Currency & Localization
-
-- **Currency**: KMF (Comorian Franc)
-- **Phone Format**: +269 XXXXXXX (7 digits after country code)
-- **Seller Dashboard**: Supports French, English, Spanish (i18n ready)
-
-## Testing
-
-### E2E Tests (Authentication)
-```bash
-cd wacomori-authentication
-npm run test:e2e
-```
-
-### Unit Tests (Frontend)
-```bash
-cd wacomori-frontend
-npm run test:unit
-```
-
 ## Architecture Notes
 
 - **Session Management**: Redis-based sessions with HTTP-only cookies
@@ -243,7 +223,7 @@ npm run test:unit
 
 ## Contributing
 
-This is a private project. For questions or issues, contact the development team.
+This is a private project. For questions or issues, contact the developer.
 
 ## License
 
